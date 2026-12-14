@@ -1,0 +1,55 @@
+Input file: inputs/jobs1.txt   (quantum = 2)
+==================== COMPARISON TABLE ====================
+Algorithm              Avg waiting   Avg turnaround   Avg response   Context switches
+FCFS                   3.33          8.67             3.33           2               
+SJF                    3.33          8.67             3.33           2               
+SRTF                   3.00          8.33             2.00           3               
+Round Robin (q = 2)    6.00          11.33            1.00           7               
+==========================================================
+
+Input file: inputs/jobs2.txt   (quantum = 2)
+==================== COMPARISON TABLE ====================
+Algorithm              Avg waiting   Avg turnaround   Avg response   Context switches
+FCFS                   9.80          14.40            9.80           4               
+SJF                    6.20          10.80            6.20           4               
+SRTF                   6.20          10.80            6.20           4               
+Round Robin (q = 2)    11.00         15.60            4.00           10              
+==========================================================
+
+Input file: inputs/jobs3.txt   (quantum = 2)
+==================== COMPARISON TABLE ====================
+Algorithm              Avg waiting   Avg turnaround   Avg response   Context switches
+FCFS                   1.00          3.80             1.00           2               
+SJF                    1.00          3.80             1.00           2               
+SRTF                   0.80          3.60             0.40           3               
+Round Robin (q = 2)    1.20          4.00             0.40           4               
+==========================================================
+
+Input file: inputs/jobs4.txt   (quantum = 2)
+==================== COMPARISON TABLE ====================
+Algorithm              Avg waiting   Avg turnaround   Avg response   Context switches
+FCFS                   16.30         20.30            16.30          9               
+SJF                    11.50         15.50            11.50          9               
+SRTF                   5.70          9.70             0.60           13              
+Round Robin (q = 2)    13.20         17.20            4.90           21              
+==========================================================
+
+Input file: inputs/jobs5.txt   (quantum = 2)
+==================== COMPARISON TABLE ====================
+Algorithm              Avg waiting   Avg turnaround   Avg response   Context switches
+FCFS                   7.40          11.80            7.40           4               
+SJF                    5.20          9.60             5.20           4               
+SRTF                   4.80          9.20             3.80           5               
+Round Robin (q = 2)    9.40          13.80            2.80           10              
+Priority (bonus)       5.80          10.20            5.80           4               
+==========================================================
+
+Input file: inputs/jobs6.txt   (quantum = 2)
+==================== COMPARISON TABLE ====================
+Algorithm              Avg waiting   Avg turnaround   Avg response   Context switches
+FCFS                   11.30         15.20            11.30          9               
+SJF                    4.10          8.00             4.10           9               
+SRTF                   4.10          8.00             4.10           9               
+Round Robin (q = 2)    12.10         16.00            4.20           23              
+==========================================================
+
