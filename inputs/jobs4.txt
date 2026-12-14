@@ -1,0 +1,13 @@
+# job_id  arrival_time  burst_time
+# test: algorithms give VERY DIFFERENT results
+# 10 jobs, NOT sorted by arrival time, one long job first then many short ones
+P7  8  6
+P1  0  12
+P3  2  1
+P10 12 4
+P2  1  2
+P5  4  2
+P9  10 1
+P4  3  8
+P6  6  1
+P8  9  3

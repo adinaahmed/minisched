@@ -1,0 +1,15 @@
+# job_id  arrival_time  burst_time
+# BONUS 2: starvation demo
+# P2 is a long job. Short jobs keep arriving before the previous short job
+# finishes, so SJF and SRTF always pick a short job and P2 starves.
+# FCFS and Round Robin do not starve P2.
+P1  0  3
+P2  1  12
+P3  2  3
+P4  4  3
+P5  7  3
+P6  10 3
+P7  13 3
+P8  16 3
+P9  19 3
+P10 22 3
