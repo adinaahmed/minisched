@@ -1,0 +1,12 @@
+# build output
+scheduler
+logger
+report
+schedule.log
+output.tmp
+expected.txt
+*.o
+
+# OS junk
+.DS_Store
+__MACOSX/
